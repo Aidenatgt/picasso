@@ -10,3 +10,13 @@ macro_rules! result {
 macro_rules! str {
     ($string:expr) => {$string.to_string()};
 }
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn str_test() {
+        let string_a = "Hello there";
+
+        assert_eq!(str!(string_a), String::from(string_a));
+    }
+}
