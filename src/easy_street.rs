@@ -1,3 +1,8 @@
+use image::{Rgb, Rgba};
+
+pub type RGB = Rgb<u8>;
+pub type RGBA = Rgba<u8>;
+
 ///`result!($type:ty) -> Result<$type, Box<dyn std::error::Error>>`
 ///`result!() -> Result<(), Box<dyn std::error::Error>>`
 #[macro_export]
