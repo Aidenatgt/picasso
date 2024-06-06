@@ -4,33 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "de2191c74407d961",
+        "id": "caf0701bf5ba4784",
         "type": "tabs",
         "children": [
           {
-            "id": "b8e9d27635a50c54",
+            "id": "6ad6018cd6720fbf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "terminal/terminal.rs.md",
                 "mode": "source",
-                "source": false
+                "source": true
               }
-            }
-          }
-        ]
-      },
-      {
-        "id": "e9a84189da673663",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "e218dc02ec533726",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {}
             }
           }
         ]
@@ -99,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Welcome.md",
+                "file": "terminal/terminal.rs.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "terminal/terminal.rs.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -139,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Welcome.md"
+                "file": "terminal/terminal.rs.md"
               }
             }
           }
@@ -160,8 +146,20 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "b8e9d27635a50c54",
+  "active": "6ad6018cd6720fbf",
   "lastOpenFiles": [
-    "Welcome.md"
+    "main.rs.md",
+    "ops/file_ops/file_ops.rs.md",
+    "ops/image_ops/image_ops.rs.md",
+    "src.md",
+    "terminal/terminal.rs.md",
+    "terminal",
+    "ops/wayland_ops/wayland_ops.rs.md",
+    "ops/ops.md",
+    "easy_street.rs.md",
+    "ops",
+    "ops/file_ops",
+    "ops/wayland_ops",
+    "ops/image_ops"
   ]
 }

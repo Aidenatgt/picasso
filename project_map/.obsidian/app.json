@@ -1,1 +1,10 @@
-{}
+{
+  "livePreview": false,
+  "propertiesInDocument": "source",
+  "showLineNumber": true,
+  "autoPairBrackets": false,
+  "autoPairMarkdown": false,
+  "smartIndentList": false,
+  "vimMode": true,
+  "alwaysUpdateLinks": true
+}
