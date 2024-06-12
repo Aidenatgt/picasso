@@ -1,3 +1,6 @@
-mod file_ops;
-mod image_ops;
-mod wayland_ops;
+pub mod file_ops;
+pub mod image_ops;
+pub mod wayland_ops;
+pub mod font_ops;
+
+pub struct Dim(u32, u32);
