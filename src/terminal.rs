@@ -1,19 +1,19 @@
 use crate::easy_street::RGB;
 
 ///Represents a colored character.
-pub struct Character {
-    chr:char,
-    color:RGB,
-    bg:Option<RGB>,
+pub struct TermChar {
+    chr: char,
+    color: RGB,
+    bg: Option<RGB>,
 }
 
-impl Character {
+impl TermChar {
     ///Create a new `Character`
     ///`color` is the color of the character itself
     ///`bg` is the background color when it is a `Some` value,
     ///and transparent when it is a `None` value.
-    pub fn new(chr:char, color:RGB, bg:Option<RGB>) -> Self {
-        Self {chr, color, bg}
+    pub fn new(chr: char, color: RGB, bg: Option<RGB>) -> Self {
+        Self { chr, color, bg }
     }
 
     pub fn get_char(&self) -> char {
@@ -30,5 +30,4 @@ impl Character {
 }
 
 #[cfg(test)]
-mod test {
-}
+mod test {}
