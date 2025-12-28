@@ -15,7 +15,7 @@ lazy_static! {
     };
 }
 
-fn get_font() -> result!(Vec<u8>) {
+pub fn get_font() -> result!(Vec<u8>) {
     let handle = SystemSource::new().select_best_match(
         &[
             family_name::FamilyName::Title("FiraCodeNerdFontMono".into()),
